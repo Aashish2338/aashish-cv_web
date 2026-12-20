@@ -1,5 +1,5 @@
 
-# ashish Vishwakarmar – CV (Next.js)
+# Aashish Vishavkarma – CV (Next.js)
 
 //bash
 npm install
