@@ -1,0 +1,570 @@
+:root {
+  --paper: #ffffff;
+  --desk: #e9edf1;
+  --ink: #1a1a1a;
+  --ink-strong: #111111;
+  --muted: #5f6770;
+  --sep: #666f78;
+  --accent: #22547a;
+  --accent-rule: #2e6087;
+  --timeline-line: #c4ccd4;
+  --timeline-dot: #8695a4;
+  --badge-bg: #e7f0f8;
+  --badge-border: #bdd2e4;
+  --badge-text: #22547a;
+  --sheet-border: #d5dce3;
+  --sheet-shadow: 0 6px 24px rgba(22, 42, 62, 0.1), 0 1px 4px rgba(22, 42, 62, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font-family: "CMU Serif", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: 9.6pt;
+  line-height: 1.32;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.cv-wrapper {
+  padding: 28px 16px 40px;
+}
+
+.cv-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+/* Exact A4 paper sheet */
+.sheet.page {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 15.5mm 15.5mm 14mm;
+  background: var(--paper);
+  border: 1px solid var(--sheet-border);
+  box-shadow: var(--sheet-shadow);
+  color: var(--ink);
+}
+
+.sheet.page-two {
+  padding-top: 15.5mm;
+}
+
+/* Header */
+.head {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+h1 {
+  margin: 0;
+  color: var(--accent);
+  font-family: "CMU Serif", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 20.5pt;
+  letter-spacing: 0.03em;
+  line-height: 1.15;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 6px 0 0;
+  color: var(--ink);
+  font-size: 9.7pt;
+  line-height: 1.25;
+}
+
+.contact-entry {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.contact .sep {
+  color: var(--sep);
+  margin: 0 11px;
+  font-size: 9.5pt;
+}
+
+.contact a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Sections */
+.section {
+  margin-top: 14px;
+}
+
+.section.first-section {
+  margin-top: 10px;
+}
+
+.section.continued-section {
+  margin-top: 0;
+}
+
+h2 {
+  position: relative;
+  margin: 0 0 8px;
+  padding-bottom: 2.5px;
+  border-bottom: 1.15px solid var(--accent-rule);
+  color: var(--accent);
+  font-family: "CMU Serif", Georgia, "Times New Roman", serif;
+  font-size: 12pt;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2.6px;
+  height: 1.6px;
+  background: linear-gradient(to bottom, rgba(34, 84, 122, 0.16), transparent);
+  pointer-events: none;
+}
+
+h3,
+h4 {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+
+p {
+  margin: 0;
+}
+
+.justified {
+  text-align: justify;
+  hyphens: none;
+}
+
+/* Technical Skills */
+.skills {
+  margin: 0;
+  padding-left: 11px;
+}
+
+.skill-item {
+  margin: 0 0 2.7px;
+  line-height: 1.3;
+  font-size: 9.25pt;
+  text-align: justify;
+}
+
+.skill-item:last-child {
+  margin-bottom: 0;
+}
+
+.skills dt {
+  display: inline;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+
+.skills dd {
+  display: inline;
+  margin: 0 0 0 4px;
+  color: var(--ink);
+}
+
+/* Experience Shared Rows */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.company-row {
+  margin-top: 2px;
+}
+
+.company-name {
+  font-size: 11.2pt;
+  line-height: 1.25;
+}
+
+.location {
+  font-style: italic;
+  font-weight: 500;
+  font-size: 9.6pt;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.job-meta {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 8.6pt;
+  line-height: 1.25;
+}
+
+/* Paytm Timeline */
+.timeline {
+  position: relative;
+  margin-top: 11px;
+  padding-left: 16px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 7px;
+  bottom: 2px;
+  width: 2px;
+  background: var(--timeline-line);
+  box-shadow: 0 0 1px rgba(34, 84, 122, 0.2);
+}
+
+.timeline-role {
+  position: relative;
+}
+
+.timeline-role + .timeline-role {
+  margin-top: 11px;
+}
+
+.timeline-role::before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--timeline-dot);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.85), 0 1px 1.5px rgba(34, 84, 122, 0.25);
+}
+
+.role-title {
+  font-size: 10.6pt;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink-strong);
+}
+
+.date-bold {
+  font-size: 9.7pt;
+  font-weight: 700;
+  color: var(--ink-strong);
+  white-space: nowrap;
+}
+
+.badge-wrap {
+  margin: 4px 0 3px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2.5px 7px 2px;
+  background: var(--badge-bg);
+  border: 1px solid var(--badge-border);
+  border-radius: 2px;
+  box-shadow: 0 1px 1.5px rgba(34, 84, 122, 0.1);
+  color: var(--badge-text);
+  font-size: 7.4pt;
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+/* SSS Sybertech (Role First on Page 2) */
+.job-role-first .role-title {
+  font-size: 10.2pt;
+}
+
+.company-subrow {
+  margin-top: 1px;
+}
+
+.company-italic {
+  font-style: italic;
+  font-weight: 500;
+  font-size: 9.6pt;
+  color: var(--ink);
+}
+
+/* Bullets */
+.bullets {
+  margin: 5px 0 0;
+  padding-left: 16px;
+  list-style: none;
+}
+
+.bullets li {
+  position: relative;
+  margin-bottom: 3.4px;
+  padding-left: 1px;
+  line-height: 1.3;
+  text-align: justify;
+  font-size: 9.2pt;
+}
+
+.bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.bullets li::before {
+  content: "•";
+  position: absolute;
+  left: -10px;
+  top: 0;
+  color: var(--ink-strong);
+  font-size: 8.5pt;
+  line-height: 1.32;
+}
+
+.timeline-bullets {
+  margin-top: 6px;
+  padding-left: 14px;
+}
+
+.timeline-bullets li {
+  margin-bottom: 3.6px;
+  font-size: 9.1pt;
+}
+
+.exp-bullets {
+  margin-top: 11px;
+  padding-left: 20px;
+}
+
+.exp-bullets li {
+  margin-bottom: 3.5px;
+  font-size: 9.5pt;
+}
+
+.exp-bullets li::before {
+  left: -11px;
+  font-size: 8.8pt;
+}
+
+/* Selected Projects */
+.project {
+  margin-bottom: 6.5px;
+  padding-left: 5px;
+}
+
+.project:last-child {
+  margin-bottom: 0;
+}
+
+.project-title {
+  font-size: 9.7pt;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.25;
+}
+
+.project-bullets {
+  margin-top: 3px;
+  padding-left: 16px;
+}
+
+.project-bullets li {
+  margin-bottom: 2.5px;
+  font-size: 9.4pt;
+}
+
+.project-bullets li::before {
+  left: -11px;
+}
+
+/* AI & Generative AI */
+.ai-bullets {
+  margin-top: 3px;
+  padding-left: 20px;
+}
+
+.ai-bullets li {
+  margin-bottom: 3px;
+  font-size: 9.4pt;
+}
+
+.ai-bullets li::before {
+  left: -11px;
+}
+
+/* Education */
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edu-degree {
+  font-size: 9.8pt;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.25;
+}
+
+.edu-date {
+  font-size: 9.5pt;
+  font-weight: 500;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.edu-school {
+  margin-top: 1px;
+  font-size: 9.4pt;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+/* Training */
+.training-list p {
+  font-size: 9.4pt;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+/* Print Button */
+.print-btn {
+  display: block;
+  margin: 26px auto 0;
+  padding: 9px 22px;
+  border: 1.25px solid var(--accent);
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--accent);
+  font-family: "CMU Serif", Georgia, "Times New Roman", serif;
+  font-size: 10.5pt;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(34, 84, 122, 0.12);
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.print-btn:hover {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(34, 84, 122, 0.22);
+}
+
+/* Responsive mobile view (screen only — must not apply when printing A4 at 210mm / ~794px) */
+@media screen and (max-width: 860px) {
+  .cv-wrapper {
+    padding: 0 0 28px;
+  }
+
+  .cv-pages {
+    gap: 12px;
+  }
+
+  .sheet.page {
+    width: 100%;
+    min-height: auto;
+    padding: 24px 18px;
+    border-left: none;
+    border-right: none;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  }
+
+  h1 {
+    font-size: 18pt;
+  }
+
+  .contact .sep {
+    margin: 0 7px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .skills {
+    padding-left: 4px;
+  }
+
+  .justified,
+  .skill-item,
+  .bullets li {
+    text-align: left;
+  }
+}
+
+/* Exact 2-page A4 print layout */
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cv-wrapper {
+    padding: 0;
+    margin: 0;
+  }
+
+  .cv-pages {
+    gap: 0;
+    display: block;
+  }
+
+  .sheet.page {
+    width: 210mm;
+    height: 297mm;
+    min-height: 297mm;
+    margin: 0;
+    padding: 15.5mm 15.5mm 14mm;
+    border: none;
+    box-shadow: none;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .sheet.page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .print-btn {
+    display: none;
+  }
+}
