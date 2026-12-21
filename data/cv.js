@@ -30,9 +30,9 @@ export const cv = {
   ],
   experience: [
     {
-      company: "Paytm (One97 Communications Limited)",
-      location: "Noida, Uttar Pradesh",
-      type: "Full-time • Apr 2025 – Present",
+      company: "Sri Aurobindo Society (Rupantar)",
+      location: "New Delhi, Delhi",
+      type: "Full-time • Sept 2024 – Present",
       roles: [
         {
           title: "Senior Software Engineer",
@@ -51,7 +51,7 @@ export const cv = {
         },
         {
           title: "Software Engineer",
-          period: "Apr 2025 – Mar 2026",
+          period: "July 2025 – July 2026",
           points: [
             "Developed Android features using Kotlin and modern Android development practices.",
             "Investigated and resolved application bugs, contributing to improved stability and release quality.",
@@ -62,12 +62,12 @@ export const cv = {
       ],
     },
     {
-      company: "SSS Sybertech Pvt. Ltd.",
+      company: "Aforeserve(Xtracover) Technologies Pvt. Ltd.",
       location: "Noida, Uttar Pradesh",
       roles: [
         {
           title: "Android Developer",
-          period: "Jun 2020 – Sep 2024",
+          period: "April 2021 – Sep 2023",
           points: [
             "Developed and maintained Android applications using Kotlin, Java, and Android SDK.",
             "Implemented MVVM architecture using Jetpack components and Kotlin Coroutines.",
@@ -82,28 +82,28 @@ export const cv = {
   ],
   projects: [
     {
-      name: "Mi Más",
+      name: "My Learning Assessment",
       points: [
         "Android telecom service application built with Kotlin, Jetpack Compose, Hilt, Room, DataStore, MVI, and Firebase.",
         "Supports account management, service upgrades, bill payments, and real-time notifications.",
       ],
     },
     {
-      name: "Paytm",
+      name: "Project Inclusion",
       points: [
         "Digital finance application built using Kotlin, Room, MVVM, Firebase, and Coroutines.",
         "Supports UPI, recharges, bill payments, ticket booking, and loan services, with a focus on security and scalability.",
       ],
     },
     {
-      name: "SSS Quick",
+      name: "XtraCover for Business",
       points: [
         "Digital order management platform for bulk order processing across India.",
         "Supports business order acceptance and management, streamlining order handling and reducing manual effort.",
       ],
     },
     {
-      name: "SSS PLTD",
+      name: "XtraCover-RevLog",
       points: [
         "Business application covering inventory, order management, ledger tracking, customer management, and analytics.",
         "Includes real-time inventory updates, financial tracking, order processing, and sales/customer insights.",
@@ -119,8 +119,8 @@ export const cv = {
     "Understand LLM integration workflows and the use of AI-powered solutions to improve developer productivity and application functionality.",
   ],
   education: [
-    { degree: "Bachelor of Science in Computer Science", date: "May 2017", school: "South West University, Pune, Maharashtra" },
-    { degree: "Senior Secondary – Non-Medical", date: "Feb 2014", school: "Laxmi Narain Dubey College, Motihari, Bihar" },
+    { degree: "Bachelor of Computer Application", date: "Jun 2017", school: "Makhanlal Chaturvedi National University, Bhopal, Madhya Pradesh" },
+    { degree: "Senior Secondary – Non-Medical", date: "April 2014", school: "D.A.V. Narang Inter College, Maharajganj, Uttar Pradesh" },
   ],
-  training: ["6-week Android development training, EXPERIA TECHNOLOGY."],
+  training: ["6-Months Android development training, Sagar Informatics Pvt. Ltd.(Sept 2020 - March 2021)"],
 };

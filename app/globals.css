@@ -7,10 +7,10 @@
   --sep: #666f78;
   --accent: #22547a;
   --accent-rule: #2e6087;
-  --timeline-line: #c4ccd4;
-  --timeline-dot: #8695a4;
-  --badge-bg: #e7f0f8;
-  --badge-border: #bdd2e4;
+  --timeline-line: #cfd3d7;
+  --timeline-dot: #b4b9be;
+  --badge-bg: #e7f0f7;
+  --badge-border: #d5e3ee;
   --badge-text: #22547a;
   --sheet-border: #d5dce3;
   --sheet-shadow: 0 6px 24px rgba(22, 42, 62, 0.1), 0 1px 4px rgba(22, 42, 62, 0.06);
@@ -237,23 +237,12 @@ p {
   padding-left: 16px;
 }
 
-.timeline::before {
-  content: "";
-  position: absolute;
-  left: 3px;
-  top: 7px;
-  bottom: 2px;
-  width: 2px;
-  background: var(--timeline-line);
-  box-shadow: 0 0 1px rgba(34, 84, 122, 0.2);
-}
-
 .timeline-role {
   position: relative;
 }
 
 .timeline-role + .timeline-role {
-  margin-top: 11px;
+  margin-top: 12px;
 }
 
 .timeline-role::before {
@@ -265,7 +254,18 @@ p {
   height: 8px;
   border-radius: 50%;
   background: var(--timeline-dot);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.85), 0 1px 1.5px rgba(34, 84, 122, 0.25);
+  z-index: 1;
+}
+
+/* Connecting vertical line strictly between consecutive role dots (stops at last dot) */
+.timeline-role:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: -13px;
+  top: 9px;
+  bottom: -21px;
+  width: 2px;
+  background: var(--timeline-line);
 }
 
 .role-title {
@@ -292,7 +292,6 @@ p {
   background: var(--badge-bg);
   border: 1px solid var(--badge-border);
   border-radius: 2px;
-  box-shadow: 0 1px 1.5px rgba(34, 84, 122, 0.1);
   color: var(--badge-text);
   font-size: 7.4pt;
   font-weight: 700;
@@ -349,12 +348,16 @@ p {
 
 .timeline-bullets {
   margin-top: 6px;
-  padding-left: 14px;
+  padding-left: 20px;
 }
 
 .timeline-bullets li {
   margin-bottom: 3.6px;
   font-size: 9.1pt;
+}
+
+.timeline-bullets li::before {
+  left: -13px;
 }
 
 .exp-bullets {
