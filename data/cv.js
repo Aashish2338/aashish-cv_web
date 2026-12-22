@@ -8,14 +8,14 @@ export const cv = {
     portfolio: "https://aashishvishavkarma.com/", // TODO: paste your Portfolio URL
   },
   summary:
-    "Senior Android Engineer with 5+ years of experience building, enhancing, and maintaining Android applications across fintech, telecom, and e-commerce domains. Currently working at Paytm, where I progressed from Software Engineer to Senior Software Engineer. Strong expertise in Kotlin, Java, Jetpack Compose, Android SDK, MVVM, MVI, and Clean Architecture. Experienced in feature development, REST API integration, application architecture, performance optimization, debugging, production issue resolution, code reviews, and cross-functional delivery. Familiar with modern Android testing practices, CI/CD workflows, Generative AI tools, LLM concepts, and AI-assisted software development.",
+    "Senior Android Developer with 4.5+ years of experience in designing, developing, enhancing, and maintaining scalable, production-ready Android applications across e-commerce, logistics, and EdTech domains. Currently working at Sri Aurobindo Society(Rupantar), having progressed from Software Developer to Senior Software Developer. Strong expertise in Kotlin, Java, Jetpack Compose, Android SDK, MVVM, MVI, and Clean Architecture. Experienced in developing complex application features, REST API integration, application architecture, state management, performance optimization, debugging, production issue resolution, code reviews, and cross-functional collaboration. Familiar with modern Android testing practices, CI/CD workflows, Generative AI tools, LLM concepts, and AI-assisted software development.",
   skills: [
-    ["Programming & Android", "Kotlin, Java, Android SDK, Jetpack Compose, XML, React Native"],
+    ["Programming & Android", "Kotlin, Java, Android SDK, Jetpack Compose, XML, Basic of Spring-Boot, KMP"],
     ["Modern Android", "ViewModel, Lifecycle, Jetpack Navigation, StateFlow, Kotlin Coroutines, Flow, WorkManager"],
     ["UI Development", "Custom Compose UI, Compose Navigation, Material Design, Material 3"],
     ["Architecture & Design", "MVVM, MVI, Clean Architecture, Modularization, Repository Pattern, SOLID Principles, Design Patterns"],
-    ["Data & Persistence", "Room, DataStore, SQLite, SharedPreferences"],
-    ["Networking & APIs", "Retrofit, Volley, Axios, REST API Integration"],
+    ["Data & Persistence", "Room, DataStore, SQLite, MySQL, SharedPreferences"],
+    ["Networking & APIs", "Ktor, Retrofit, Volley, Axios, REST API Integration"],
     ["Dependency Injection", "Hilt, Dagger 2"],
     ["Testing", "JUnit, Mockito, MockK, Espresso, Compose UI Testing, Unit Testing"],
     ["Performance & Debugging", "ANR Analysis, LeakCanary, Android Profiler, Crash Analysis, Memory Leak Detection, Performance Tuning"],
@@ -23,9 +23,9 @@ export const cv = {
     ["Libraries & SDKs", "Coil, Glide, Fresco, Picasso, Brightcove, Firebase, ML Kit"],
     ["Analytics & Engagement", "AppsFlyer, CleverTap, Netcore, AdMob, Facebook Ads"],
     ["Build, CI/CD & Release", "Gradle, Git, CI/CD, GitHub Actions, Jenkins, Google Play Store Release Management"],
-    ["Tools & Collaboration", "Android Studio, VS Code, Jira, Confluence, Agile/Scrum"],
+    ["Tools & Collaboration", "Android Studio, IntelliJ IDEA, VS Code, Jira, Confluence, Agile/Scrum"],
     ["Generative AI", "Large Language Models (LLMs), Prompt Engineering, AI Integration, LLM Integration"],
-    ["AI APIs", "OpenAI API, Google Gemini API"],
+    ["AI APIs", "OpenAI API, Claude API, Google Gemini API"],
     ["AI Development Tools", "GitHub Copilot, Cursor, ChatGPT, Claude, Google Gemini"],
   ],
   experience: [
@@ -35,11 +35,11 @@ export const cv = {
       type: "Full-time • Sept 2024 – Present",
       roles: [
         {
-          title: "Senior Software Engineer",
+          title: "Senior Software Developer",
           period: "Apr 2026 – Present",
           promoted: true,
           points: [
-            "Promoted from Software Engineer to Senior Software Engineer in April 2026.",
+            "Promoted from Software Developer to Senior Software Developer in April 2026.",
             "Develop and maintain Android application features using Kotlin, Java, and Jetpack Compose.",
             "Contribute to application architecture and technical decisions using MVVM, MVI, Clean Architecture, SOLID principles, and design patterns.",
             "Review pull requests, maintain coding standards, and support technical problem-solving within the development team.",
@@ -50,7 +50,7 @@ export const cv = {
           ],
         },
         {
-          title: "Software Engineer",
+          title: "Software Developer",
           period: "July 2025 – July 2026",
           points: [
             "Developed Android features using Kotlin and modern Android development practices.",
@@ -84,34 +84,36 @@ export const cv = {
     {
       name: "My Learning Assessment",
       points: [
-        "Android telecom service application built with Kotlin, Jetpack Compose, Hilt, Room, DataStore, MVI, and Firebase.",
-        "Supports account management, service upgrades, bill payments, and real-time notifications.",
+        "Android K–12 Learning & Student Assessment application built with Kotlin, Jetpack Compose, Hilt, Room, DataStore, MVI, and Firebase.",
+        "Developed and maintained an educational Android application designed for K–12 students to improve learning outcomes through short, curriculum-aligned quizzes and interactive assessments.",
+        "Provides student performance analytics, assessment results, insightful feedback, and real-time progress tracking to encourage consistent practice and improve subject knowledge.",
       ],
     },
     {
       name: "Project Inclusion",
       points: [
-        "Digital finance application built using Kotlin, Room, MVVM, Firebase, and Coroutines.",
-        "Supports UPI, recharges, bill payments, ticket booking, and loan services, with a focus on security and scalability.",
+        "EdTech & Inclusive Education application built using Kotlin, Jetpack Compose, Room, MVVM, Firebase, and Coroutines.",
+        "Developed and maintained an educational application designed to empower teachers and special educators with resources, training modules, and tools for identifying and supporting students with learning difficulties.",
+        "Provides online learning courses, inclusive education resources, student screening and assessment tools, and progress tracking to promote accessible and inclusive classroom environments.",
       ],
     },
     {
       name: "XtraCover for Business",
       points: [
-        "Digital order management platform for bulk order processing across India.",
-        "Supports business order acceptance and management, streamlining order handling and reducing manual effort.",
+        "Developed and maintained a B2B e-commerce application that enables mobile retailers and business partners to purchase refurbished, open-box, and sealed smartphones, laptops, and tablets at wholesale prices.",
+        "Provides product browsing, category and brand-based filtering, bulk and single-unit ordering, business KYC registration, payment integration, and warranty-related services.",
       ],
     },
     {
       name: "XtraCover-RevLog",
       points: [
-        "Business application covering inventory, order management, ledger tracking, customer management, and analytics.",
-        "Includes real-time inventory updates, financial tracking, order processing, and sales/customer insights.",
+        "Field force tracking and reverse logistics application designed to help authorized partners manage e-waste pickup requests, assigned leads, and collection operations.",
+        "Provides pickup assignment management, lead tracking, and information sharing with supervisors, enabling efficient coordination and paperless reverse logistics operations.",
       ],
     },
   ],
   competencies:
-    "Android Application Development, Kotlin Development, Jetpack Compose, Mobile Application Architecture, REST API Integration, Performance Optimization, Application Security, Production Support, Code Review, Debugging, Agile Development, Technical Problem Solving",
+    "Android Application Development, Kotlin Development, Jetpack Compose, Kotlin Multiplatform, Mobile Application Architecture, REST API Integration, Performance Optimization, Application Security, Production Support, Code Review, Debugging, Agile Development, Technical Problem Solving",
   ai: [
     "Familiar with Generative AI concepts, Large Language Models (LLMs), prompt engineering, and AI-assisted software development.",
     "Explored AI API integration concepts using OpenAI API and Google Gemini API for Android application use cases.",
