@@ -83,6 +83,7 @@ export const cv = {
   projects: [
     {
       name: "My Learning Assessment",
+      link: "https://play.google.com/store/apps/details?id=com.mla.application&hl=en_IN",
       points: [
         "Android K–12 Learning & Student Assessment application built with Kotlin, Jetpack Compose, Hilt, Room, DataStore, MVI, and Firebase.",
         "Developed and maintained an educational Android application designed for K–12 students to improve learning outcomes through short, curriculum-aligned quizzes and interactive assessments.",
@@ -91,6 +92,7 @@ export const cv = {
     },
     {
       name: "Project Inclusion",
+      link: "https://play.google.com/store/apps/details?id=com.pi.ProjectInclusion&hl=en_IN",
       points: [
         "EdTech & Inclusive Education application built using Kotlin, Jetpack Compose, Room, MVVM, Firebase, and Coroutines.",
         "Developed and maintained an educational application designed to empower teachers and special educators with resources, training modules, and tools for identifying and supporting students with learning difficulties.",
@@ -99,6 +101,7 @@ export const cv = {
     },
     {
       name: "XtraCover for Business",
+      link: "https://play.google.com/store/apps/details?id=com.xtracover.b2bdharmah&hl=en_IN",
       points: [
         "Developed and maintained a B2B e-commerce application that enables mobile retailers and business partners to purchase refurbished, open-box, and sealed smartphones, laptops, and tablets at wholesale prices.",
         "Provides product browsing, category and brand-based filtering, bulk and single-unit ordering, business KYC registration, payment integration, and warranty-related services.",
@@ -106,6 +109,7 @@ export const cv = {
     },
     {
       name: "XtraCover-RevLog",
+      link: "https://play.google.com/store/apps/details?id=com.xtracover.revlog&hl=en_IN",
       points: [
         "Field force tracking and reverse logistics application designed to help authorized partners manage e-waste pickup requests, assigned leads, and collection operations.",
         "Provides pickup assignment management, lead tracking, and information sharing with supervisors, enabling efficient coordination and paperless reverse logistics operations.",

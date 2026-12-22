@@ -133,7 +133,15 @@ export default function Page() {
           <Section title="Selected Projects">
             {cv.projects.map((p) => (
               <div className="project" key={p.name}>
-                <h4 className="project-title">{p.name}</h4>
+                <h4 className="project-title">
+                  {p.link ? (
+                    <a href={p.link} target="_blank" rel="noreferrer">
+                      {p.name}
+                    </a>
+                  ) : (
+                    p.name
+                  )}
+                </h4>
                 <Bullets items={p.points} className="project-bullets" />
               </div>
             ))}
