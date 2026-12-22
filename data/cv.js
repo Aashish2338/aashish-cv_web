@@ -85,7 +85,7 @@ export const cv = {
       name: "My Learning Assessment",
       link: "https://play.google.com/store/apps/details?id=com.mla.application&hl=en_IN",
       points: [
-        "Android K–12 Learning & Student Assessment application built with Kotlin, Jetpack Compose, Hilt, Room, DataStore, MVI, and Firebase.",
+        // "Android K–12 Learning & Student Assessment application built with Kotlin, Jetpack Compose, Hilt, Room, DataStore, MVI, and Firebase.",
         "Developed and maintained an educational Android application designed for K–12 students to improve learning outcomes through short, curriculum-aligned quizzes and interactive assessments.",
         "Provides student performance analytics, assessment results, insightful feedback, and real-time progress tracking to encourage consistent practice and improve subject knowledge.",
       ],
@@ -94,7 +94,7 @@ export const cv = {
       name: "Project Inclusion",
       link: "https://play.google.com/store/apps/details?id=com.pi.ProjectInclusion&hl=en_IN",
       points: [
-        "EdTech & Inclusive Education application built using Kotlin, Jetpack Compose, Room, MVVM, Firebase, and Coroutines.",
+        // "EdTech & Inclusive Education application built using Kotlin, Jetpack Compose, Room, MVVM, Firebase, and Coroutines.",
         "Developed and maintained an educational application designed to empower teachers and special educators with resources, training modules, and tools for identifying and supporting students with learning difficulties.",
         "Provides online learning courses, inclusive education resources, student screening and assessment tools, and progress tracking to promote accessible and inclusive classroom environments.",
       ],
